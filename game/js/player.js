@@ -242,8 +242,4 @@ export class Player {
       this.hp = clamp(this.hp + dt * 1.5, 0, this.maxHp);
     }
   }
-
-  get score() {
-    return 0;
-  }
 }
